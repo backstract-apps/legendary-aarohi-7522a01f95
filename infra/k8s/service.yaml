@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: legendary-aarohi-7522a01f95-srv
+spec:
+  selector:
+    app: legendary-aarohi-7522a01f95
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
